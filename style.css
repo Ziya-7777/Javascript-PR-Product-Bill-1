@@ -1,0 +1,77 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f2f2f2;
+    padding: 40px;
+}
+
+.bill-container {
+    width: 400px;
+    margin: auto;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.shop-name {
+    text-align: center;
+    margin: 0;
+    color:cadetblue;
+}
+
+.shop-info {
+    text-align: center;
+    font-size: 16px;
+    color:burlywood;
+}
+
+.bill-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+.bill-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.bill-table th,
+.bill-table td {
+    border-bottom: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+
+.bill-table th {
+    background-color: #f7f7f7;
+}
+
+.total-section {
+    margin-top: 15px;
+    font-size: 15px;
+}
+
+.total-section p {
+    display: flex;
+    justify-content: space-between;
+    margin: 6px 0;
+}
+
+.grand-total {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.thank-you {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 16px;
+    color: #7e7979;
+}

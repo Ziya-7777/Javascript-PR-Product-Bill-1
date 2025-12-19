@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Single Product Bill</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bill-container">
+
+    <h1 class="shop-name">Z-Optics</h1>
+    <p class="shop-info">Near Main Road, Bilimora</p>
+
+    <hr>
+
+    <div class="bill-info">
+        <p><strong>Bill No:</strong> 101</p>
+        <p><strong>Date:</strong> 19-12-2025</p>
+    </div>
+
+    <table class="bill-table">
+        <thead>
+            <tr>
+                <th>Product</th>
+                <th>Qty</th>
+                <th>Price</th>
+                <th>Amount</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td id="p_name"></td>
+                <td id="qty"></td>
+                <td id="price"></td>
+                <td id="amount"></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="total-section">
+        <p>Subtotal: <span id="subtotal"></span></p>
+        <p>Discount (10%): <span id="discount"></span></p>
+        <hr>
+        <p>Grand Total: <span id="grandtotal"></span></p>
+    </div>
+
+    <p class="thank-you">Thank you for shopping!</p>
+
+</div>
+
+<script>
+    let pname = document.getElementById('p_name');
+        let qty = document.getElementById('qty');
+        let price = document.getElementById('price');
+        let Amount = document.getElementById('amount');
+        let Subtotal = document.getElementById('Subtotal');
+        let discont = document.getElementById('discount');
+        let grandtotal = document.getElementById('grandtotal');
+
+        pname.innerText = prompt("Enter Product Name:");
+        qty.innerText = prompt("Enter Product Qty:");
+        price.innerText += prompt("Enter Product Price:");
+
+        amount.innerText += qty.innerText * price.innerText;
+        subtotal.innerText = amount.innerText;
+
+        discount.innerText = amount.innerText * 0.10;
+        grandtotal.innerText = amount.innerText - discount.innerText;
+</script>
+</body>
+</html>
